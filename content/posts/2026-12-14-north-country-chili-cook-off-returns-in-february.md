@@ -15,7 +15,7 @@ attachments:
 carousel: true
 draft: false
 ---
-![Description of photo](https://github.com/TurnKeyTrips/volunteer-transportation-center/commit/7a166f14ed50393d81254e38d85fa301f4d2bc36)
+![Description of photo](https://raw.githubusercontent.com/TurnKeyTrips/volunteer-transportation-center/refs/heads/main/assets/images/posts/CHILI%20COOK-OFF%20SILVER%20LEAF%20DINER.JPEG)
 
 Your text starts here.
 
