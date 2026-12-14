@@ -15,6 +15,12 @@ attachments:
 carousel: true
 draft: false
 ---
+![Description of photo](https://github.com/TurnKeyTrips/volunteer-transportation-center/commit/7a166f14ed50393d81254e38d85fa301f4d2bc36)
+
+Your text starts here.
+
+
+
 (WATERTOWN, NY) – The Volunteer Transportation Center Foundation will mark the 28th anniversary of its Annual North Country Chili Cook-Off in February. The event will return in the hybrid format it adopted in 2023, being offered first at participating restaurants and businesses in Jefferson, Lewis and St. Lawrence Counties and culminating with its in-person event at the Dulles State Office Building in Watertown.
 
 “We’re excited to gear up again for this amazing annual event, which keeps getting better and better each year,” said Jeremiah S. Papineau, Director of Communications and Foundation Director for the VTC. “When we introduced the restaurant-to-restaurant format during the COVID-19 pandemic, it provided a tremendous boost to the participating restaurants. Building on that success, we created a hybrid model that combines the restaurant-to-restaurant experience with our traditional in-person event. The combination has been a tremendous success, benefiting everyone involved. It has truly enhanced this beloved community event — and our largest fundraiser — in ways that have made it even better.”
