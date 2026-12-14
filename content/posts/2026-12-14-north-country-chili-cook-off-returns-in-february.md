@@ -8,8 +8,10 @@ summary: >-
 photos:
   - /images/posts/CHILI COOK-OFF SILVER LEAF DINER.JPEG
 attachments:
-  - label: Download printable flyer
+  - label: Download Entry Form Packet
     file: /files/flyers/North Country Chili Cook-Off Entry Packet.pdf
+  - label: Download Sponsor Form Packet
+    file: /files/flyers/North Country Chili Cook-Off Sponsor Form.pdf
 carousel: true
 draft: false
 ---
