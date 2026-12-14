@@ -17,8 +17,7 @@ draft: false
 ---
 ![Silver Leaf Diner, DeKalb Junction, took home the People’s Choice Award for receiving the most votes in the restaurant-to-restaurant portion of this year’s North Country Chili Cook-Off. In addition, they took home this year’s Top Fundraiser Award, raising $3,642 for the VTC. Seen here are owner Traci Kirker, center, and “Grandma” Loretta Thayer with Jeremiah S. Papineau, Director of Communications and Foundation Director for the VTC.](https://raw.githubusercontent.com/TurnKeyTrips/volunteer-transportation-center/refs/heads/main/assets/images/posts/CHILI%20COOK-OFF%20SILVER%20LEAF%20DINER.JPEG)
 
-Your text starts.
-
+Silver Leaf Diner, DeKalb Junction, took home the People’s Choice Award for receiving the most votes in the restaurant-to-restaurant portion of this year’s North Country Chili Cook-Off. In addition, they took home this year’s Top Fundraiser Award, raising $3,642 for the VTC. Seen here are owner Traci Kirker, center, and “Grandma” Loretta Thayer with Jeremiah S. Papineau, Director of Communications and Foundation Director for the VTC. The North Country Chili Cook-Off will return with its restaurant-to-restaurant format Monday, Feb. 1, 2027, which will run through Wednesday, Feb. 24, 2027. The in-person competition at the Dulles State Office Building will return Saturday, Feb. 27, 2027. 
 
 
 (WATERTOWN, NY) – The Volunteer Transportation Center Foundation will mark the 28th anniversary of its Annual North Country Chili Cook-Off in February. The event will return in the hybrid format it adopted in 2023, being offered first at participating restaurants and businesses in Jefferson, Lewis and St. Lawrence Counties and culminating with its in-person event at the Dulles State Office Building in Watertown.
