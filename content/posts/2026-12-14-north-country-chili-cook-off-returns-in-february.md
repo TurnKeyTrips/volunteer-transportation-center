@@ -15,9 +15,9 @@ attachments:
 carousel: true
 draft: false
 ---
-![Description of photo](https://raw.githubusercontent.com/TurnKeyTrips/volunteer-transportation-center/refs/heads/main/assets/images/posts/CHILI%20COOK-OFF%20SILVER%20LEAF%20DINER.JPEG)
+![Silver Leaf Diner, DeKalb Junction, took home the People’s Choice Award for receiving the most votes in the restaurant-to-restaurant portion of this year’s North Country Chili Cook-Off. In addition, they took home this year’s Top Fundraiser Award, raising $3,642 for the VTC. Seen here are owner Traci Kirker, center, and “Grandma” Loretta Thayer with Jeremiah S. Papineau, Director of Communications and Foundation Director for the VTC.](https://raw.githubusercontent.com/TurnKeyTrips/volunteer-transportation-center/refs/heads/main/assets/images/posts/CHILI%20COOK-OFF%20SILVER%20LEAF%20DINER.JPEG)
 
-Your text starts here.
+Your text starts.
 
 
 
