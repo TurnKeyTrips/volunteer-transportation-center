@@ -6,7 +6,7 @@ summary: >-
   The Volunteer Transportation Center Foundation will mark the 28th anniversary
   of its Annual North Country Chili Cook-Off in February. 
 photos:
-  - /images/posts/CHILI COOK-OFF SILVER LEAF DINER.JPEG
+  - /images/posts/CHILI COOK-OFF SILVER LEAF DINER AWARD.JPEG
 attachments:
   - label: Download Entry Form Packet
     file: /files/flyers/North Country Chili Cook-Off Entry Packet.pdf
